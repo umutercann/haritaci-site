@@ -6,7 +6,7 @@
 <li>Oyunun kendi hesabı yoktur. Adını, e-postanı ya da başka iletişim bilgini istemeyiz. Android'de oyun, bulut kaydı için Google Play Games'e (varsa) otomatik giriş yapar.</li>
 <li>Kendi sunucumuz yoktur. İlerlemen, ipuçların ve ayarların cihazında saklanır; cihazında iCloud ya da Google Play Games açıksa o hesaba da yedeklenir (aşağıda).</li>
 <li>Oyunun nasıl oynandığını anlamak için Google Firebase Analytics ile adsız kullanım istatistikleri toplarız.</li>
-<li>Oyun Google AdMob aracılığıyla reklam gösterir. Reklamlar aşağıda anlatıldığı gibi cihaz tanımlayıcılarını kullanabilir; yalnız yasanın gerektirdiği izinle.</li>
+<li>Oyun Google AdMob aracılığıyla reklam gösterir; bu reklamların bir kısmı Unity Ads'ten gelir. Reklamlar aşağıda anlatıldığı gibi cihaz tanımlayıcılarını kullanabilir; yalnız yasanın gerektirdiği izinle.</li>
 <li>Satın almaların tamamını Apple (App Store) ya da Google (Google Play) yürütür. Ödeme bilgilerini hiç görmeyiz.</li>
 </ul>
 <h2>Cihazında saklanan veriler</h2>
@@ -25,13 +25,14 @@
 <p>Haritaların zorluğunu ayarlamak ve hataları görmek için oyun, Google Firebase Analytics'e oyun olayları gönderir: hangi haritanın başladığı, bittiği ya da bırakıldığı, geçen süre, kullanılan ipucu sayısı, dokunulan tarifin türü, öğretici adımları, çark, izlenen reklamlar ve alınan ürünün kodu. Firebase bunlara kendiliğinden bir uygulama kurulum kimliği, cihaz modeli, işletim sistemi, dil, uygulama sürümü, oturum süresi ve IP adresinden çıkarılan yaklaşık konum ekler; izin verdiysen reklam kimliği de kullanılabilir. Adını, e-postanı ya da yazdığın bir metni göndermeyiz.</p>
 <p><strong>İzin ve kapatma.</strong> Toplama, ilk açılıştaki izin pencereleri kapanmadan başlamaz. Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre ve izin gereken diğer yerlerde yalnız izin formunda cihazında bilgi depolanmasına ve bunlara erişilmesine izin verirsen başlar; reddedersen ya da cevap vermezsen istatistik toplanmaz. Seçimini <strong>Ayarlar → Gizlilik ayarları</strong> bölümünden değiştirebilirsin. Nerede olursan ol, <strong>Ayarlar → Kullanım istatistikleri</strong> anahtarıyla toplamayı istediğin an kapatabilirsin. Kapatınca ya da izni geri alınca oyun yeni istatistik göndermez ve uygulama kurulum kimliğini sıfırlar; daha önce gönderilenler Google'da, kendi saklama süresi dolana dek kalır.</p>
 <p>Google'ın bu verileri nasıl işlediği: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></p>
-<h2>Reklamlar (Google AdMob)</h2>
+<h2>Reklamlar (Google AdMob ve Unity Ads)</h2>
 <p>Oyun ücretsizdir ve Google AdMob (Google LLC / Google Ireland Ltd.) reklamlarıyla desteklenir. Reklam göstermek ve ölçmek için Google Mobile Ads SDK şunları toplayabilir:</p>
 <ul>
 <li>reklam kimliği (Android) ya da IDFA (iOS; yalnız takibe izin verirsen) gibi cihaz tanımlayıcıları,</li>
 <li>IP adresi, cihaz modeli, işletim sistemi, dil ve IP adresinden çıkarılan yaklaşık konum,</li>
 <li>reklam etkileşim verisi (ör. reklamın gösterilip gösterilmediği, dokunulup dokunulmadığı).</li>
 </ul>
+<p><strong>Unity Ads.</strong> AdMob, Unity Ads (Unity Technologies) reklamlarını da gösterebilir. Bunun için oyunun içindeki Unity Ads SDK aynı tür verileri toplayabilir: cihaz tanımlayıcıları (reklam kimliği, yalnız takibe izin verirsen IDFA, IDFV), IP adresi ve yaklaşık konum, cihaz bilgisi ve reklam etkileşim verisi. Aşağıdaki izin seçimin Unity Ads için de geçerlidir. Unity'nin gizlilik politikası: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a></p>
 <p><strong>İzin.</strong> Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre ve gerektiren diğer bölgelerde oyun, kişiselleştirilmiş reklam göstermeden önce Google'ın izin formuyla (User Messaging Platform) iznini ister. Seçimini istediğin zaman <strong>Ayarlar → Gizlilik ayarları</strong> bölümünden değiştirebilirsin (izin gereken bölgelerde görünür).</p>
 <p><strong>iOS takip izni.</strong> iOS'ta IDFA kullanılmadan önce oyun, Apple'ın Uygulama Takip Şeffaflığı penceresiyle izin ister. İzin vermezsen yine reklam görürsün, ama bu reklamlar IDFA ile kişiselleştirilmez. Bunu iOS Ayarlar → Gizlilik ve Güvenlik → Takip bölümünden değiştirebilirsin.</p>
 <p><strong>Ödüllü reklamlar</strong> her zaman isteğe bağlıdır; bir ipucu, ek bir çark hakkı ya da kaçırdığın bir günün haritası karşılığında izlemeyi sen seçersin.</p>
